@@ -1,6 +1,6 @@
 # 🚀 CodePilot AI
 
-> **AI-powered coding assistant that converts natural-language prompts into clean, structured, and compilable source code.**
+AI-powered coding assistant that converts natural-language prompts into clean, structured, and compilable source code.
 
 CodePilot AI is a full-stack AI coding assistant built with **Next.js, Node.js, Express, TypeScript, and OpenAI**.
 
