@@ -21,5 +21,5 @@ app.use("/api/code", codeRoutes);
 const PORT = process.env.PORT || 5000;
 
 app.listen(PORT, () => {
-  console.log(`CodePilot AI backend running on port ${PORT}`);
+  console.logg(`CodePilot AI backend running on port ${PORT}`);
 });
